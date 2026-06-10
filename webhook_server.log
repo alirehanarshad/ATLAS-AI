@@ -1,0 +1,5 @@
+2026-06-10 02:23:42,928 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-10 02:23:42,929 INFO: [33mPress CTRL+C to quit[0m
+2026-06-10 02:23:50,967 INFO: Received trade signal: {'action': 'BUY', 'ticker': 'BTCUSD', 'contracts': 0.1, 'tp': 62710.01, 'sl': 60250.79, 'reasoning': 'Simulated bullish momentum detected at 61480.4. (Mocked Signal)'}
+2026-06-10 02:23:50,968 INFO: 127.0.0.1 - - [10/Jun/2026 02:23:50] "POST /webhook HTTP/1.1" 200 -
